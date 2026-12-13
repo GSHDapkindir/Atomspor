@@ -18,7 +18,7 @@ headers = {
 
 
 def get_base_domain():
-    fallback = "https://www.atomsportv480.top"
+    fallback = "https://www.atomsportv522.top/"
     try:
         r1 = requests.get(
             START_URL, headers=headers, allow_redirects=False, timeout=10
